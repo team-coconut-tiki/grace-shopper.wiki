@@ -18,4 +18,4 @@
 * When 'checking out' a card, edit card to add your name to claim task(s)
 
 ## Front-end Styling
-* UI package: [Semantic UI](https://semantic-ui.com/introduction/getting-started.html)
+* UI package: [Bulma](https://bulma.io/documentation/overview/start/)
