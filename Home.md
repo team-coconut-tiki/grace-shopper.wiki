@@ -13,5 +13,10 @@ Here's some groovy links!
 
 * [Database Schema](https://dbdiagram.io/d/5dc1d77aedf08a25543d8f8c)
 
+#### Code Review Notes
+* [Tuesday notes from Ben](https://docs.google.com/document/d/1YuD4kwltx4b8JW4WzDigJccEilDy65SNv6ongtdvXcU/edit)
+  * [Why floats are bad news in JS - example](https://repl.it/@benpjenkins/PeachpuffImpossibleRuntimes)
+* [Tuesday notes and code from Collin](https://gist.github.com/collin/b13e29b7693b2b4caffcbaab416d33c3)
+
 ### Coconuts!
 * [Some fun coconut facts](https://www.popoptiq.com/types-of-coconuts/)
