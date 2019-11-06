@@ -17,5 +17,10 @@ Here's some groovy links!
   * [Why floats are bad news in JS - example](https://repl.it/@benpjenkins/PeachpuffImpossibleRuntimes)
 * [Tuesday notes and code from Collin](https://gist.github.com/collin/b13e29b7693b2b4caffcbaab416d33c3)
 
+#### React Hooks Resources
+* [Query Params](https://peterbeshai.com/use-query-params/) (from Collin)
+* [React Hooks](https://scrimba.com/p/p7P5Hd/crmJRqfm) (from Crispy)
+* [Redux Hooks](https://react-redux.js.org/next/api/hooks) (from Jasmine)
+
 ### Coconuts!
 * [Some fun coconut facts](https://www.popoptiq.com/types-of-coconuts/)
