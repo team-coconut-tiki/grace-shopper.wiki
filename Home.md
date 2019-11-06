@@ -6,6 +6,8 @@ Here's some groovy links!
 
 * [Team Contract](https://docs.google.com/document/d/172E1EBY0-aU_gVqziFIunT2WZyIlHg8jVhlMpe_SVps/edit?usp=sharing)
 
+* Feedback: [SBIR Model](https://www.mindtools.com/pages/article/situation-behavior-impact-feedback.htm)
+
 ### Notes & Diagrams
 * [Redux Schema](https://docs.google.com/document/d/1G6RGZmcblpPi_xlmpvvizTTkJvqH69jiUfMIzCi__Xo/edit)
 
