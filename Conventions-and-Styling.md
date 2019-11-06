@@ -9,6 +9,7 @@
 
 ## File Management
 * Filenames (including models) should start with lowercase letter
+  * except: React component filenames should be Capitalized
 * Models should be capitalized
 * Model properties should be specified in camelCase
 
