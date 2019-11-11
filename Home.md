@@ -1,5 +1,7 @@
 Welcome to the grace-shopper wiki!
 
+### [App now deployed on Heroku!](http://secret-anchorage-02278.herokuapp.com/)
+
 Here's some groovy links!
 ### Team stuff
 * [Establishing Norms](https://docs.google.com/document/d/1RpYVesWLxh4mcfSf37SS-jPygE-rIqIRKzdAxHWSJVY/edit?usp=sharing): what we all decided as a team for best practices
